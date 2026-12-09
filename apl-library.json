@@ -1,20 +1,20 @@
 {
-  "name": "oslo_config",
-  "package": "oslo.config",
-  "version": "1.0.0",
-  "title": "مكتبة oslo_config — مكتبة oslo_config للغة APL للغة APL",
-  "description": "مكتبة oslo_config للغة APL. كلمات عربية للغة APL تلف حزمة oslo_config.",
-  "entry": "oslo_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oslo.config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oslo_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_config"
+ "name": "oslo_config",
+ "package": "oslo.config",
+ "version": "1.0.0",
+ "title": "مكتبة oslo_config للغة APL",
+ "description": "مكتبة oslo_config للغة APL. كلمات عربية للغة APL تلف حزمة oslo_config.",
+ "entry": "oslo_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oslo.config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oslo_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oslo_config"
 }
